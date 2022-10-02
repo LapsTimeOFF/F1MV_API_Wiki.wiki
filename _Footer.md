@@ -1,0 +1,1 @@
+This wiki is not affiliated to F1MV (MultiViewer for F1), FOM, F1TV or the F1 compagnies. I'm just a fan of F1 and F1MV.
